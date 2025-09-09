@@ -1,0 +1,200 @@
+*{
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+header{
+    height: 100vh;
+    width: 6%;
+
+}
+
+#home{
+    display: flex;
+}
+
+#iconeMenu{
+    width: 100%;
+    height: 10vh;
+    background-color:#0f0f0f;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#menuSvg{
+    width: 100%;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#menuSvg>svg{
+    margin-bottom: 60px;
+
+}
+
+#menu{
+    fill: white;
+    width: 40%;
+}
+#checkbox{
+    opacity: 0;
+    width: 90px;
+    height: 90px;
+    position: absolute;
+    z-index: 109;   
+    
+}
+
+#checkbox:checked~aside{
+    left: 0;
+}
+
+aside {
+    width: 270px;
+    height: 100vh;
+    position: absolute;
+    top: 0;
+    background-color: white;
+    left: -270px;
+    transition: 0.5s;
+    color: white;
+    text-align: center;
+   
+    z-index: 99;
+
+}
+ul{
+    list-style: none;
+    text-decoration: none;
+    
+}
+input{
+    z-index: 99;
+
+}
+
+#divFlex{
+    display: flex;
+}
+
+#setinha{
+    width: 90px;
+    height: 10vh;
+    background-color: #0f0f0f;
+    fill: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+
+#setinha svg{
+
+    width: 50px;
+    height: 10vh;
+    background-color: #0f0f0f;
+    fill: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+#tullen{
+    width: 180px;
+    height: 10vh;
+    background-color: #2916e0;;
+    display: flex;
+    justify-content: center;
+    align-items: center
+}
+
+#containerImages{
+    width: 94%;
+    height: 100vh;
+    display: flex;
+}
+
+
+
+#camaleao{
+    background-image: url(5.jpg.webp);
+    background-position: 20% 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: multiply;
+    flex-grow: 1;
+    transition: 0.5s;
+    overflow: hidden;
+    position: relative;
+    transition: 0.5s;
+}
+
+#camaleao:hover{
+    flex-grow: 5;
+ 
+}
+
+#mulher{
+    background-image: url(1.jpg.webp) ;
+    background-position: 20% 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: multiply;
+    flex-grow: 1;
+    overflow: hidden;
+    position: relative;
+    transition: 0.5s;
+}
+#mulher:hover {
+ flex-grow: 5;
+
+}
+#cachorro {
+    background-image: url(2.jpg.webp);
+    background-position: 20% 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: multiply;
+    flex-grow: 1;
+    overflow: hidden;
+    position: relative;
+    transition: 0.5s;
+}
+#cachorro:hover {
+    flex-grow: 5;
+   
+}
+#mar {
+    background-image: url(3.jpg.webp);
+    background-position: 20% 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: multiply;
+    flex-grow: 1;
+    overflow: hidden;
+    position: relative;
+    transition: 0.5s;
+}
+#mar:hover {
+    flex-grow: 5;
+   
+   }
+#carro {
+    background-image: url(4.jpg.webp);
+    background-position: 20% 0;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-blend-mode: multiply;
+    flex-grow: 1;
+    overflow: hidden;
+    position: relative;
+    transition: 0.5s;
+}
+#carro:hover {
+    flex-grow: 5;
+   
+   }
